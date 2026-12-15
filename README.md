@@ -1,6 +1,6 @@
 # Resume Website
 
-This repository hosts my professional resume at [resume.vanshdeshwal.dev](https://resume.vanshdeshwal.dev).
+This repository hosts my professional resume at [resume.deshwal.fyi](https://resume.deshwal.fyi).
 
 ## Features
 
